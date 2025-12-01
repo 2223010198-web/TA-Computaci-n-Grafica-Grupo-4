@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salón Virtual - Computación Gráfica</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+</head>
+<body>
+
+    <div id="ui-container">
+        <h2>Computación Gráfica</h2>
+        <div class="menu-scroll">
+            <button onclick="window.cambiarTema('transformaciones')">1. Transformaciones (Directo)</button>
+            <button onclick="window.cambiarTema('curvas')">2. Curvas Bezier (Directo)</button>
+            <hr>
+            <button onclick="window.cambiarTema('nube')">3. Nube de Puntos</button>
+            <button onclick="window.cambiarTema('brep')">4. Rep. Fronteras (B-Rep)</button>
+            <button onclick="window.cambiarTema('csg')">5. Geom. Constructiva (CSG)</button>
+            <button onclick="window.cambiarTema('fractal')">6. Fractales</button>
+            <button onclick="window.cambiarTema('texturas')">7. Texturizado</button>
+            <hr>
+            <button onclick="window.cambiarTema('reset')" class="btn-reset">Vista General</button>
+        </div>
+        <div id="info-box">Selecciona un tema.</div>
+    </div>
+
+    <div id="submenu-ui" style="display: none; position: absolute; top: 20px; right: 20px; background: rgba(0,0,0,0.9); padding: 20px; border-radius: 10px; color: white; border: 1px solid #00ff88; width: 220px;">
+        <h3 id="submenu-title" style="margin-top:0; color: #00ff88;">Opciones</h3>
+        <div id="submenu-content">
+            </div>
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>

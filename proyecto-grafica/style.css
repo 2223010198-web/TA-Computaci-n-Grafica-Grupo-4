@@ -1,0 +1,76 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1a1a1a;
+}
+
+canvas {
+    display: block;
+}
+
+#ui-container {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 280px;
+    background: rgba(0, 0, 0, 0.85);
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    backdrop-filter: blur(5px);
+    max-height: 90vh;
+    display: flex;
+    flex-direction: column;
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 1.2rem;
+    text-align: center;
+    color: #4db8ff;
+    border-bottom: 1px solid #444;
+    padding-bottom: 10px;
+}
+
+.menu-scroll {
+    overflow-y: auto;
+    flex-grow: 1;
+    padding-right: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    background: #333;
+    color: #eee;
+    border: 1px solid #555;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-align: left;
+    font-size: 0.9rem;
+}
+
+button:hover {
+    background: #4db8ff;
+    color: #000;
+}
+
+.btn-reset {
+    background: #d9534f;
+    text-align: center;
+    font-weight: bold;
+}
+
+#info-box {
+    margin-top: 15px;
+    font-size: 0.85rem;
+    color: #aaa;
+    background: #222;
+    padding: 10px;
+    border-radius: 6px;
+    border-left: 3px solid #4db8ff;
+}
